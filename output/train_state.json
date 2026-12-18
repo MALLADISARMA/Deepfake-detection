@@ -1,0 +1,5 @@
+{
+  "last_epoch": 40,
+  "last_ckpt": "output/ckpt\\epoch_040.keras",
+  "base_trainable": false
+}
